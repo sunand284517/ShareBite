@@ -1,5 +1,5 @@
 # ShareBite - Food Waste Reducer 🍽️
-
+It is th df jhdfnskv jcvnufvh u
 A beautiful, responsive web platform connecting restaurants and households with NGOs and volunteers to reduce food waste while fighting hunger in communities.
 
 ## 🌟 Features
